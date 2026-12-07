@@ -3,7 +3,7 @@
 const path = require('path');
 const remarkSdkVersion = require('./plugins/remark-sdk-version');
 
-const androidSdkVersion = '3.2.0-rc1';
+const androidSdkVersion = '3.2.0';
 
 module.exports = {
   title: 'Veeplay Documentation',
